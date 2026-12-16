@@ -204,6 +204,18 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .summary a { color: inherit; text-underline-offset: .22em; }
 .summary a:hover { color: #ffb452; }
+.annual {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .55em 2em;
+  margin-top: 2em;
+  border-top: 1px solid var(--line);
+  padding-top: 1.4em;
+}
+.annual h3 { max-width: 16em; }
+.annual div { flex: 1 1 32em; max-width: 69ch; }
+.annual p + p { margin-top: .5em; }
 .intro-offer {
   display: flex;
   justify-content: space-between;
