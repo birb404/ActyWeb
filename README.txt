@@ -125,7 +125,7 @@ Gemensamma assets för ActyWebs egen startsida.
 - Äldre truck- och mascot-assets finns kvar som arbetsmaterial, men används inte på huvudsidan just nu.
 - `assets/images/actyweb-logo.png` och äldre logo-assets är arbetsmaterial. Undvik att upprepa full-loggan i innehållskort.
 
-Lägg bara generella ActyWeb-assets här. Kundspecifika bilder ska ligga under respektive demo.
+Lägg bara generella ActyWeb-assets här. Använd egna illustrationer till de fiktiva exemplen. Håll kundmaterial utanför det publika repot.
 
 ### demos/
 
@@ -144,7 +144,7 @@ Varje demo bör kunna fungera fristående med egna:
 Demo-URL:er bör följa enkel struktur:
 
 ```text
-/demos/foretagsnamn/
+/demos/bransch/
 ```
 
 ## Copyregler

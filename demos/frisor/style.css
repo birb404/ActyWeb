@@ -1,0 +1,12 @@
+:root{--ink:#52132a;--paper:#fff6f1;--rose:#fadcd6;--round:36px}
+.mast,.button{background:var(--ink);color:var(--paper)}
+.mark,h1,h2{font:italic 500 clamp(2.1rem,3vw,3rem)/1 Garamond,Georgia,serif;letter-spacing:-.045em}
+.mark svg{width:.82em}
+.intro,#inspiration{background:var(--rose)}
+.intro{padding-block:3.4vw}
+.intro img{border-radius:50% 50% 4px 4px;max-width:510px;justify-self:end}
+h1{font-size:min(10.5vw,9rem)}
+h2{font-size:clamp(2.45rem,4vw,4rem)}
+.gallery img{border-radius:48% 48% 0 0}
+.gallery figcaption{text-align:center}
+@media(max-width:760px){.intro{text-align:center;padding:0 var(--pad)}.intro img{max-width:340px}h1{font-size:min(22vw,6.8rem)}.intro p{margin-inline:auto}.mark{font-size:1.85rem}.button{font-size:.98rem}}

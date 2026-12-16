@@ -1,0 +1,13 @@
+:root{--ink:#ffeace;--paper:#0c0a08;--fire:#ff713d}
+.mast{border-bottom:1px solid var(--line)}
+.mark svg,nav a:last-child,h1 em{color:var(--fire)}
+nav,h2{font:800 1.35rem/1.1 Barlow,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:min(9.3vw,8rem);line-height:.89;text-transform:uppercase}
+h1 em{font-style:normal}
+.intro small{color:#eec381}
+.intro img{margin-block:18px;mask-image:radial-gradient(ellipse 66% 68%,#000 85%,transparent)}
+.button{background:var(--fire);color:#110e09;border:0;text-transform:uppercase;font:800 1.3rem Barlow,sans-serif;letter-spacing:.04em;padding:.6em 1em}
+#motiv{border-block:1px solid var(--line);background:#191511}
+h2{font-size:clamp(2rem,3vw,2.9rem)}
+.gallery figcaption{color:#e9bf89}
+@media(max-width:760px){h1{font-size:min(18vw,6.2rem)}nav{font-size:1.04rem}.intro img{margin-top:0}}

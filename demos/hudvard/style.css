@@ -1,0 +1,10 @@
+:root{--ink:#203b34;--paper:#fbf6eb;--round:36px}
+.mark,h1,h2{font:italic 500 clamp(1.7rem,3vw,2.7rem)/1 Garamond,Georgia,serif;letter-spacing:-.04em}
+h1{font-size:min(9vw,8.2rem)}
+h2{font-size:clamp(2.65rem,4.4vw,4.5rem)}
+.intro{background:#dde3cf;gap:2%;padding-block:3.2vw}
+.intro img{border-radius:50%;max-width:495px;justify-self:end}
+.button,#besok{background:var(--ink);color:var(--paper)}
+#besok h2{margin-bottom:0}
+details:first-child{padding-top:0}
+@media(max-width:760px){.intro{padding-block:0 2rem;text-align:center}.intro img{max-width:340px}.intro p{margin-inline:auto}h1{font-size:min(19vw,6rem)}#besok h2{margin-bottom:.5em}}
