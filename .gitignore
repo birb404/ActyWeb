@@ -1,0 +1,13 @@
+# Local environment and authorization material
+.env
+.env.*
+*.dpapi
+client_secret*.json
+credentials.json
+token.json
+
+# Local preview artifacts
+.DS_Store
+Thumbs.db
+_site/
+.jekyll-cache/

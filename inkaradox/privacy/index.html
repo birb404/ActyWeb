@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy | INKARADOX</title>
+    <meta name="description" content="How the internal INKARADOX distribution app uses Google OAuth and YouTube data, stores records and handles revocation and deletion requests.">
+    <link rel="canonical" href="https://actyweb.se/inkaradox/privacy/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Privacy Policy | INKARADOX">
+    <meta property="og:description" content="How the internal INKARADOX distribution app uses Google OAuth and YouTube data, stores records and handles revocation and deletion requests.">
+    <meta property="og:url" content="https://actyweb.se/inkaradox/privacy/">
+    <meta property="og:image" content="https://actyweb.se/inkaradox/assets/moon-2172.webp">
+    <meta property="og:image:alt" content="INKARADOX beneath a purple moon">
+    <link rel="icon" type="image/webp" href="../assets/badge-192.webp">
+    <link rel="preload" href="../assets/road-rage.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../studio.css">
+  </head>
+  <body>
+    <a class="skip" href="#policy">Skip to content</a>
+    <header class="wrap masthead">
+      <a class="brand" href="../" aria-label="INKARADOX home">
+        <img src="../assets/badge-192.webp" width="72" height="72" alt="">
+        <span>INKARADOX</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="../">Studio</a>
+        <a href="../#distribution">Distribution</a>
+        <a href="#contact">Contact</a>
+        <a href="./" aria-current="page">Privacy Policy</a>
+      </nav>
+      <a class="channel" href="https://www.youtube.com/@Inkaradox" aria-label="INKARADOX on YouTube">
+        <svg aria-hidden="true" viewBox="0 0 28 20" fill="currentColor"><path fill-rule="evenodd" d="M27.4 3.2A3.6 3.6 0 0 0 25 .7C22.8 0 14 0 14 0S5.2 0 3 .7A3.6 3.6 0 0 0 .6 3.2C0 5.4 0 10 0 10s0 4.6.6 6.8A3.6 3.6 0 0 0 3 19.3c2.2.7 11 .7 11 .7s8.8 0 11-.7a3.6 3.6 0 0 0 2.4-2.5c.6-2.2.6-6.8.6-6.8s0-4.6-.6-6.8ZM11.2 14.3V5.7l7.4 4.3Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 20 20 4M5 4h15v15"/></svg>
+      </a>
+    </header>
+    <main id="policy" class="wrap">
+      <div class="policy-title frame">
+        <img class="portrait" src="../assets/ink-768.webp" srcset="../assets/ink-768.webp 768w, ../assets/ink-1536.webp 1536w"
+             sizes="(max-width: 760px) 96vw, (max-width: 1300px) 56vw, 744px"
+             width="1536" height="1024" alt="">
+        <h1>Privacy Policy</h1>
+      </div>
+      <article class="policy" aria-label="INKARADOX privacy policy">
+        <p>INKARADOX is a private Windows application that one studio operator uses to manage the studio’s YouTube channel. This policy covers that application. You can read these pages without signing in or giving us access to your Google account.</p>
+
+        <h2>Google data we access</h2>
+        <p>The operator signs in on Google’s website and authorizes INKARADOX through Google OAuth. The app uses YouTube API Services, specifically the YouTube Data API, to read the authorized channel’s ID, name, handle, uploads, playlists and playlist entries, including private items.</p>
+        <p>For studio videos, the app checks titles, descriptions, tags, translations, language settings, thumbnails, caption tracks, file details, processing status, visibility and publication settings. It also reads the IDs and status information YouTube returns for each job.</p>
+        <p>Google’s <a href="https://developers.google.com/identity/protocols/oauth2/scopes#youtube"><code>youtube.force-ssl</code> permission</a> is broad. It can allow editing and permanent deletion of videos, captions, ratings and comments. The current workflow uses it for distribution, including subtitle uploads. It does not manage ratings or comments or delete YouTube content.</p>
+
+        <h2>How we use the data</h2>
+        <p>The operator checks the channel identity and existing uploads to avoid duplicates. For an approved job, the app can send video files, thumbnails, subtitles, translated titles and descriptions to YouTube, organize videos into playlists and verify the results.</p>
+        <p>The app can queue approved tasks, retry interrupted work and add missing translations to existing studio uploads. The current upload workflow requires private visibility and checks that no publication time is set. Scheduling releases is in development.</p>
+
+        <h2>Who receives the data</h2>
+        <p>The intended recipients are the authorized operator and Google, including YouTube. Google handles sign-in and receives API requests and upload data. Its <a href="https://policies.google.com/privacy">Privacy Policy</a> explains how Google processes information.</p>
+        <p>The operator uses Codex for development and operational assistance. Information included in that work, such as diagnostic output, may be processed by Codex. The extent of that processing is still under review. Studio policy prohibits selling Google user data, using it for advertising or sharing it unnecessarily with third parties.</p>
+
+        <h2>Local storage and security</h2>
+        <p>The app connects to Google over HTTPS. It uses the Windows Data Protection API (DPAPI) under the operator’s Windows account to protect saved OAuth client credentials, the refresh token and resumable upload links. It obtains short-lived access tokens when it runs.</p>
+        <p>The app also writes job records and queue reports on the device. They can include resource IDs, file details, progress, errors and verification results. These files are outside the app’s DPAPI protection. The app reads studio files from the operator’s device. These studio pages do not set analytics cookies or embed a YouTube player.</p>
+
+        <h2>Retention and deletion</h2>
+        <p><strong>Current behavior.</strong> The app keeps local authorization and job records between runs to resume work, verify delivery and prevent duplicates. When an upload completes normally, the app clears the saved session link. An interrupted upload can leave recovery information on the device.</p>
+        <p><strong>Intended policy.</strong> Keep credentials and tokens only while authorization is needed and remove them when access is revoked or the app is retired. Remove temporary sessions when recovery is no longer needed. Keep operational records only as needed for distribution and duplicate prevention. Applicable deletion requests cover relevant local records and backups.</p>
+        <p>Automatic cleanup after revocation, removal of stale sessions, routine refresh or deletion of stored API data, and deletion from backups have not been verified. Revoking access alone does not erase existing local copies.</p>
+
+        <h2>Revoking access</h2>
+        <p>To stop access, open <a href="https://security.google.com/settings/security/permissions">Google Account security settings</a>, select INKARADOX under third-party connections and remove access. Future API access will require new authorization.</p>
+        <p>To request deletion of stored data, <a href="mailto:kontakt@actyweb.se">email the studio</a> with the channel handle and the records concerned. Do not send passwords, authorization codes or tokens. Removing local records leaves videos and other data on YouTube intact. To remove those, use YouTube or YouTube Studio.</p>
+
+        <h2>Google and YouTube terms</h2>
+        <p>The <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements, and the <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services Terms of Service</a> and <a href="https://developers.google.com/youtube/terms/developer-policies">Developer Policies</a> govern use of the APIs. By using the distribution app, the operator agrees to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+        <h2>Contact</h2>
+        <p>For privacy questions, complaints or deletion requests about INKARADOX, contact <a href="mailto:kontakt@actyweb.se">kontakt@actyweb.se</a>.</p>
+      </article>
+    </main>
+    <footer id="contact">
+      <span>Contact <a href="mailto:kontakt@actyweb.se">kontakt@actyweb.se</a></span>
+      <a href="../">Back to studio</a>
+    </footer>
+  </body>
+</html>
