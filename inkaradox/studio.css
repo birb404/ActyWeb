@@ -55,7 +55,13 @@ svg:first-child { width: 1.4em; }
 .channel:hover, .watch:hover { background: var(--purple); color: white; }
 
 .panels, .details { display: grid; gap: var(--gap); }
-.banner img { width: 100%; height: auto; }
+.banner img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2.45;
+  object-fit: cover;
+  object-position: 50% 66%;
+}
 .intro, .policy-title { isolation: isolate; overflow: hidden; }
 .portrait, .intro::before, .policy-title::before {
   position: absolute;
@@ -158,7 +164,7 @@ footer > a { border-left: 1px solid #fff9; padding-left: 1.6em; }
   body { font-size: 1rem; }
   .wrap { width: 95%; }
   .brand { font-size: clamp(2.65rem, 15cqw, 3.7rem); }
-  .banner img { aspect-ratio: 1.82; object-fit: cover; }
+  .banner img { aspect-ratio: 1.4; }
   .intro { display: flex; flex-direction: column-reverse; }
   .intro::before { content: none; }
   .intro .portrait {
@@ -181,6 +187,7 @@ footer > a { border-left: 1px solid #fff9; padding-left: 1.6em; }
   .policy { padding-inline: 3%; }
 }
 @media (max-width: 540px) {
+  .banner img { aspect-ratio: 1.06; }
   footer { flex-direction: column; gap: .85em; font-size: .94rem; }
   footer > a { border: none; padding: 0; }
 }
