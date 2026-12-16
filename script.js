@@ -1,29 +1,56 @@
-const navToggle = document.querySelector(".nav-toggle");
-const siteNav = document.querySelector(".site-nav");
+const toggle = document.querySelector(".nav-toggle");
+const menu = document.querySelector(".site-nav");
 const year = document.querySelector("#year");
+if (year) year.textContent = new Date().getFullYear();
 
-if (year) {
-  year.textContent = new Date().getFullYear();
-}
+if (toggle && menu) {
+  function setOpen(open) {
+    menu.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Stäng meny" : "Öppna meny");
+  }
 
-if (navToggle && siteNav) {
-  navToggle.addEventListener("click", () => {
-    const isOpen = siteNav.classList.toggle("is-open");
-    navToggle.setAttribute("aria-expanded", String(isOpen));
+  toggle.addEventListener("click", () => setOpen(!menu.classList.contains("is-open")));
+  document.addEventListener("click", event => {
+    if (!toggle.contains(event.target)) setOpen(false);
   });
-
-  siteNav.addEventListener("click", (event) => {
-    if (event.target instanceof HTMLAnchorElement) {
-      siteNav.classList.remove("is-open");
-      navToggle.setAttribute("aria-expanded", "false");
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && menu.classList.contains("is-open")) {
+      setOpen(false);
+      toggle.focus();
     }
   });
+  document.addEventListener("focusin", event => {
+    if (!event.target.closest(".site-header")) setOpen(false);
+  });
+  window.matchMedia("(max-width: 800px)").addEventListener("change", () => setOpen(false));
+  toggle.classList.add("ready");
 }
 
-document.querySelectorAll('a[href="#top"]').forEach((link) => {
-  link.addEventListener("click", (event) => {
-    event.preventDefault();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-    history.replaceState(null, "", "#top");
+const showcase = document.querySelector(".showcase");
+if (showcase) {
+  const preview = showcase.querySelector(".showcase-preview a");
+  const image = preview.querySelector("img");
+  const entries = [...showcase.querySelectorAll(".choices a")];
+  const buttons = entries.map((link, index) => {
+    const name = link.querySelector("span").textContent;
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = String(index + 1).padStart(2, "0");
+    button.setAttribute("aria-label", "Förhandsvisa " + name);
+    button.setAttribute("aria-pressed", String(index === 0));
+    function select() {
+      buttons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+      preview.href = link.href;
+      image.src = new URL("preview.webp", link.href).href;
+      image.alt = "Öppna demo för " + name;
+    }
+    button.addEventListener("click", select);
+    link.addEventListener("focus", select);
+    link.addEventListener("pointerenter", event => {
+      if (event.pointerType === "mouse") select();
+    });
+    link.before(button);
+    return button;
   });
-});
+}

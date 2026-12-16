@@ -7,7 +7,7 @@
     <link rel="icon" href="assets/images/actyweb-logo-dark.png" type="image/png" />
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="privacy-page">
+  <body class="privacy-page" id="top">
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="ActyWeb startsida">
         <picture>
@@ -15,15 +15,16 @@
           <img src="assets/images/actyweb-wordmark-green-transparent.png" width="1000" height="320" alt="ActyWeb" decoding="async" />
         </picture>
       </a>
-      <button class="nav-toggle" type="button" aria-label="Öppna meny" aria-expanded="false">
+      <button aria-controls="menu" class="nav-toggle" type="button" aria-label="Öppna meny" aria-expanded="false">
         <span></span>
         <span></span>
       </button>
-      <nav class="site-nav" aria-label="Huvudmeny">
+      <nav class="site-nav" id="menu" aria-label="Huvudmeny">
         <a href="index.html#sa-fungerar-det">Så fungerar det</a>
         <a href="index.html#erbjudande">Pris</a>
         <a href="index.html#exempel">Exempel</a>
-        <a href="index.html#kontakt">Kontakt</a>
+        <a href="index.html#fragor">Vanliga frågor</a>
+        <a class="button" href="index.html#kontakt">Kontakt ↗</a>
       </nav>
     </header>
 
