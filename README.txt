@@ -86,7 +86,7 @@ Inte:
 
 > Det här ser ut som en AI-genererad mall.
 
-## KILAB-lärdom
+## Lärdom från industridesign
 
 Försök inte göra industriföretag till startup-sidor.
 
@@ -103,11 +103,7 @@ Använd företagets befintliga identitet och tonalitet. Om företaget redan har 
 ├── assets/
 │   └── images/
 ├── demos/
-│   ├── blackrum/
-│   ├── futura/
-│   ├── hugos/
-│   ├── kilab/
-│   └── niffes/
+│   └── index.html
 ```
 
 ### Rotfiler
@@ -135,13 +131,7 @@ Lägg bara generella ActyWeb-assets här. Kundspecifika bilder ska ligga under r
 
 Varje undermapp är en separat statisk demosida.
 
-Exempel:
-
-- `demos/kilab/`
-- `demos/blackrum/`
-- `demos/niffes/`
-- `demos/hugos/`
-- `demos/futura/`
+Spara privata kundförslag utanför det publika repot.
 
 Varje demo bör kunna fungera fristående med egna:
 
@@ -156,20 +146,6 @@ Demo-URL:er bör följa enkel struktur:
 ```text
 /demos/foretagsnamn/
 ```
-
-### screenshots/
-
-Screenshots behövs normalt inte för ActyWebs huvudsida vid varje revision.
-
-För kundsidor/demos kan screenshots sparas under respektive demo när sidan börjar bli färdig. Dessa är arbetsmaterial, inte kunddata.
-
-Används för att snabbt kontrollera:
-
-- desktop
-- mobil
-- hero
-- exempel/demos
-- kontakt
 
 ## Copyregler
 

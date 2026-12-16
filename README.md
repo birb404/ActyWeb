@@ -13,7 +13,7 @@ From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` with
 
 ## ActyWeb and demos
 
-The home page, privacy page and demo index share the root CSS and navigation script. Each business demo uses its own folder, shared `demos/demo.css`, `demos/demo.js` and local fonts under `assets/fonts/`. KILAB's local script loads the map on request. Older screenshots and the original text notes predate the redesign.
+The home page, privacy page and demo index share the root CSS and navigation script. Each business demo uses its own folder, shared `demos/demo.css`, `demos/demo.js` and local fonts under `assets/fonts/`. Only fictional examples belong in the public portfolio. Keep private client materials outside the repository.
 
 Keep the demo disclosure, source attribution and noindex tag. Confirm permission for the images before release. Refresh each `preview.webp` from the 1440 × 888 desktop view resized to 960 × 592. Test the links, keyboard controls, gallery and narrow screens before publishing. Keep customer downloads outside this public repository.
 
