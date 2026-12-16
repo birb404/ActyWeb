@@ -205,17 +205,35 @@ img { max-width: 100%; height: auto; display: block; }
 .summary a { color: inherit; text-underline-offset: .22em; }
 .summary a:hover { color: #ffb452; }
 .annual {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: .55em 2em;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5%;
   margin-top: 2em;
-  border-top: 1px solid var(--line);
-  padding-top: 1.4em;
+  padding: clamp(20px, 2.6vw, 38px);
+  background: #eaf0dd;
+  border-radius: 14px;
 }
-.annual h3 { max-width: 16em; }
-.annual div { flex: 1 1 32em; max-width: 69ch; }
-.annual p + p { margin-top: .5em; }
+.annual h3 { color: var(--green); }
+.annual h4 { font-size: 1.08em; margin: 0 0 .35em; }
+.annual ul { margin: .85em 0 0; }
+.annual li:last-child { margin-bottom: 0; }
+.renewal { border-left: 1px solid var(--line); padding-left: 8%; }
+.renewal ul { margin-top: .5em; font-size: .92em; }
+.renewal li { padding-left: 1em; margin-bottom: .15em; }
+.renewal li::before { content: "•"; }
+.campaign-label {
+  display: inline-block;
+  margin-bottom: .85em;
+  color: #ffb452;
+  font-size: .83em;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+@media (max-width: 860px) {
+  .annual { grid-template-columns: minmax(0, 1fr); gap: 1.1em; }
+  .renewal { border-left: none; border-top: 1px solid var(--line); padding: 1em 0 0; }
+}
 .intro-offer {
   display: flex;
   justify-content: space-between;
