@@ -29,6 +29,12 @@ if (toggle && menu) {
 
 const showcase = document.querySelector(".showcase");
 if (showcase) {
+  // Local files have no server to resolve a directory to its index.
+  if (location.protocol === "file:") {
+    document.querySelectorAll('a[href^="demos/"][href$="/"]').forEach(link => {
+      link.href += "index.html";
+    });
+  }
   const preview = showcase.querySelector(".showcase-preview a");
   const image = preview.querySelector("img");
   const entries = [...showcase.querySelectorAll(".choices a")];
